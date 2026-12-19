@@ -1,0 +1,44 @@
+{
+  "rows_total": 9994,
+  "columns_total": 23,
+  "missing_values_total": 12150,
+  "total_sales": 2297201.07,
+  "total_profit": 286397.79,
+  "avg_discount": 0.1562,
+  "returned_rows": 800,
+  "by_category": {
+    "Furniture": {
+      "Sales": 741999.98,
+      "Profit": 18451.25,
+      "Quantity": 8028
+    },
+    "Office Supplies": {
+      "Sales": 719046.99,
+      "Profit": 122490.88,
+      "Quantity": 22906
+    },
+    "Technology": {
+      "Sales": 836154.1,
+      "Profit": 145455.66,
+      "Quantity": 6939
+    }
+  },
+  "by_region": {
+    "Central": {
+      "Sales": 501239.88,
+      "Profit": 39706.45
+    },
+    "East": {
+      "Sales": 678781.36,
+      "Profit": 91522.84
+    },
+    "South": {
+      "Sales": 391721.9,
+      "Profit": 46749.71
+    },
+    "West": {
+      "Sales": 725457.93,
+      "Profit": 108418.79
+    }
+  }
+}
